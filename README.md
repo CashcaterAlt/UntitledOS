@@ -12,7 +12,7 @@ THIS PROJECT IS NOT MADE WITH AI. IT IS NOT VIBE-CODED AND WILL NEVER BE.
 
 Windows™ Northwood is an Open Source effort to develop a quality operating system that is compatible with applications and drivers written for the Microsoft® Windows™ NT family of operating systems (NT4, 2000, XP, 2003, Vista, 7), built on ReactOS.
 
-The goal of this Windows Northwood project is to try and make it look like Windows 8 from GMM's Alternate Windows Timeline.
+The goal of the Windows Northwood project is to try and make it look like Windows 8 from GMM's Alternate Windows Timeline, while also having some quality of life improvements.
 
 The code of Windows Northwood is licensed under [GNU GPL 2.0](https://github.com/CashcaterAlt/Windows Northwood/blob/master/COPYING).
 
