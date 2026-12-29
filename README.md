@@ -4,7 +4,9 @@
   </a>
 </p>
 
----
+
+## A QUICK REMINDER
+THIS PROJECT IS NOT MADE WITH AI. IT IS NOT VIBE-CODED AND WILL NEVER BE.
 
 ## What is Windows Northwood?
 
